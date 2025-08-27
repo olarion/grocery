@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Lucky Me Chicken Noodles 55g",
+    "image": "https://cdn.shopify.com/s/files/1/0641/5806/2783/products/4800016557814.png",
+    "prices": {
+      "SM": {"price": "₱9.50", "link": "#"},
+      "Robinsons": {"price": "₱9.25", "link": "#"},
+      "Puregold": {"price": "₱9.30", "link": "#"},
+      "Landers": {"price": "₱9.10", "link": "#"},
+      "S&R": {"price": "₱9.20", "link": "#"}
+    }
+  },
+  {
+    "name": "Coke 1.5L",
+    "image": "https://cdn.shopify.com/s/files/1/0015/9390/0111/products/coke_1_5l.png",
+    "prices": {
+      "SM": {"price": "₱89.00", "link": "#"},
+      "Robinsons": {"price": "₱87.50", "link": "#"},
+      "Puregold": {"price": "₱88.00", "link": "#"},
+      "Landers": {"price": "₱86.00", "link": "#"},
+      "S&R": {"price": "₱87.00", "link": "#"}
+    }
+  }
+]
