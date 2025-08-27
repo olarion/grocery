@@ -1,7 +1,7 @@
 [
   {
     "name": "Lucky Me Chicken Noodles 55g",
-    "image": "https://cdn.shopify.com/s/files/1/0641/5806/2783/products/4800016557814.png",
+    "image": "luckymechkn55g.png",
     "prices": {
       "SM": {"price": "₱9.50", "link": "#"},
       "Robinsons": {"price": "₱9.25", "link": "#"},
@@ -12,7 +12,7 @@
   },
   {
     "name": "Coke 1.5L",
-    "image": "https://cdn.shopify.com/s/files/1/0015/9390/0111/products/coke_1_5l.png",
+    "image": "coke1p5ltr.png",
     "prices": {
       "SM": {"price": "₱89.00", "link": "#"},
       "Robinsons": {"price": "₱87.50", "link": "#"},
